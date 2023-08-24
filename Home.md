@@ -1,5 +1,7 @@
 Welcome to the BoostyStreamWidget-WebUI wiki!
 
 
+Русский гайд
+English guide
 
-Changelog [here](https://github.com/zevordex/BoostyStreamWidget-WebUI/wiki/Changelog)
+[Changelog ](https://github.com/zevordex/BoostyStreamWidget-WebUI/wiki/Changelog)
