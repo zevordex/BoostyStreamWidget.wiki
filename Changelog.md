@@ -8,7 +8,7 @@
 * Optimised server code.
 
 ## Version 0.4
-* Experement, no public version.
+* Experiment, no public version.
 
 ## Version 0.3
 * Github page release
