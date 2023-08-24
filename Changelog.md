@@ -1,3 +1,14 @@
 # The list of versions and updates.
 
 ## Version 0.5
+* Added widget link in Web-UI
+* The application's working principle has been redesigned.
+* Added "custom CSS file" option in Web-UI
+* Added "custom JS file" option in Web-UI
+* Optimised server code.
+
+## Version 0.4
+* Experement, no public version.
+
+## Version 0.3
+* Github page release
