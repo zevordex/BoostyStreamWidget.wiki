@@ -1,7 +1,8 @@
 # The list of versions and updates.
-## Version 0.6
+## Version 0.6-0.65
 * Added color settings
 * Added built in progressbar
+* Bug fixes
 
 ## Version 0.5
 * Added widget link in Web-UI
